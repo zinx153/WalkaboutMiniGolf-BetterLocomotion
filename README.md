@@ -71,6 +71,8 @@ The mod uses Harmony patches on the game's IL2CPP code:
 
 - Tested and working in both single player and online multiplayer. All changes run on your own client only, so other players see you move and turn normally and don't need the mod.
 - The mod doesn't include or redistribute any game files.
+- **Use at your own risk.** This is an unofficial fan mod, not made or supported by the game's developers. Turn it off by removing the DLL from `BepInEx\plugins`.
+- **Game updates can break it.** The mod patches the game's internal code, so a Walkabout Mini Golf update can stop it working or cause odd behaviour until it's updated. If that happens, remove the DLL and check [Releases](../../releases) for a newer version.
 
 ## License
 
