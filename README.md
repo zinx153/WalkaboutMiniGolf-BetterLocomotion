@@ -69,7 +69,7 @@ The mod uses Harmony patches on the game's IL2CPP code:
 
 ## Notes
 
-- So far this has only been tested in single player.
+- Tested and working in both single player and online multiplayer. All changes run on your own client only, so other players see you move and turn normally and don't need the mod.
 - The mod doesn't include or redistribute any game files.
 
 ## License
